@@ -1,0 +1,24 @@
+{
+  "name": "codex-app-hud",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local session statistics for Codex on macOS",
+  "license": "MIT",
+  "engines": {
+    "node": "^22.13.0 || ^24.0.0 || >=26.0.0"
+  },
+  "scripts": {
+    "start": "bash scripts/start-hud.command --parity",
+    "build:launcher": "bash scripts/create-launcher.sh --parity",
+    "status": "node src/injector/inject.mjs --health",
+    "test": "vitest run",
+    "test:browser": "node tests/parity-ui.browser.mjs"
+  },
+  "dependencies": {
+    "ws": "8.23.1"
+  },
+  "devDependencies": {
+    "vitest": "5.1.2"
+  }
+}
